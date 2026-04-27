@@ -42,7 +42,7 @@ export function SiteHeader() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-4 py-2 text-sm font-medium glow-sm hover:glow-primary transition-all"
           >
-            Hire Waleed
+            Book a Call
           </a>
         </nav>
 
