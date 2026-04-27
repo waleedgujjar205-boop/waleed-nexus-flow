@@ -24,6 +24,16 @@ const channels = [
 ];
 
 function ContactPage() {
+  const [sent, setSent] = useState(false);
+  const [form, setForm] = useState({ name: "", email: "", project: "" });
+
+  const onSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.project}`);
+    window.location.href = `mailto:waleedgujjar205@gmail.com?subject=${encodeURIComponent("New project — " + form.name)}&body=${body}`;
+    setSent(true);
+  };
+
   return (
     <div className="mx-auto max-w-4xl px-6 pt-20 pb-16">
       <Reveal className="text-center max-w-2xl mx-auto">
