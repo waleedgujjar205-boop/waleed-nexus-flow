@@ -7,6 +7,7 @@ import { ServiceCard } from "@/components/ServiceCard";
 import { Counter } from "@/components/Counter";
 import { Reveal } from "@/components/Reveal";
 import { Testimonials } from "@/components/Testimonials";
+import { FloatingNodes } from "@/components/FloatingNodes";
 
 export const Route = createFileRoute("/")({
   head: () => ({
