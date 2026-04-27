@@ -27,15 +27,16 @@ function Index() {
       {/* HERO */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10">
-          <img src={heroImg} alt="" width={1920} height={1280} className="w-full h-full object-cover opacity-40" />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/70 to-background" />
+          <img src={heroImg} alt="" width={1920} height={1280} className="w-full h-full object-cover opacity-30" />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-background/75 to-background" />
         </div>
         <div className="absolute inset-0 grid-pattern opacity-30 -z-10" />
+        <FloatingNodes />
 
-        <div className="mx-auto max-w-7xl px-6 pt-24 pb-32 md:pt-32 md:pb-40 text-center">
+        <div className="relative mx-auto max-w-7xl px-6 pt-24 pb-32 md:pt-32 md:pb-40 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-1.5 text-xs uppercase tracking-widest text-primary">
-              <Sparkles className="w-3.5 h-3.5" /> 8 Years of Industry Experience
+              <Sparkles className="w-3.5 h-3.5" /> 8 Years · 300+ Agents · Team of 4
             </span>
           </motion.div>
 
@@ -45,8 +46,8 @@ function Index() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="mt-6 font-display font-bold text-5xl md:text-7xl lg:text-8xl tracking-tight"
           >
-            <span className="block">WALEED AI</span>
-            <span className="block text-gradient">AUTOMATION</span>
+            <span className="block">AI Automation</span>
+            <span className="block text-gradient">n8n Expert.</span>
           </motion.h1>
 
           <motion.p
@@ -55,8 +56,8 @@ function Index() {
             transition={{ duration: 0.7, delay: 0.25 }}
             className="mt-8 mx-auto max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed"
           >
-            Elite automation & multi-agent ecosystems built for businesses that refuse to plateau.
-            Voice AI, SEO autopilot, social engagement, and revenue intelligence — engineered, deployed, and optimized end-to-end.
+            8 Years of industry experience · 300+ Delivered Agents · Leading a Team of 4 Experts.
+            Voice AI, SEO autopilot, social engagement, and revenue intelligence — engineered end-to-end.
           </motion.p>
 
           <motion.div
@@ -66,7 +67,7 @@ function Index() {
             className="mt-10 flex flex-wrap items-center justify-center gap-4"
           >
             <a href="https://wa.me/923707837631" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-semibold glow-primary hover:scale-105 transition-transform">
-              Start a Project <ArrowRight className="w-4 h-4" />
+              Book a Call <ArrowRight className="w-4 h-4" />
             </a>
             <Link to="/services" className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 backdrop-blur px-7 py-3.5 text-sm font-medium hover:border-primary/60 transition-colors">
               Explore Services
