@@ -108,6 +108,47 @@ function Index() {
         </div>
       </section>
 
+      {/* FOUNDER */}
+      <section className="mx-auto max-w-7xl px-6 mt-32">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+          <Reveal>
+            <div className="relative">
+              <div className="absolute -inset-6 bg-primary/25 blur-3xl rounded-full" />
+              <div className="relative rounded-3xl overflow-hidden border border-primary/30 shadow-[0_30px_80px_-20px_oklch(0.82_0.21_145/30%)]">
+                <img src={founderImg} alt="Waleed Saleem — Founder of Waleed.AI Automation" width={1024} height={1024} loading="lazy" className="w-full h-full object-cover" />
+              </div>
+            </div>
+          </Reveal>
+          <Reveal delay={0.15}>
+            <span className="text-xs uppercase tracking-widest text-primary">About the Founder</span>
+            <h2 className="mt-3 font-display font-bold text-3xl md:text-5xl">AI Automation Expert <br/>& <span className="text-gradient">n8n Specialist</span>.</h2>
+            <p className="mt-6 text-muted-foreground leading-relaxed">
+              I am <strong className="text-foreground">Waleed</strong>, leading an elite team of 4 experts with <strong className="text-foreground">8 years</strong> of industry experience. We build high-end AI ecosystems that run on autopilot with n8n workflows. With <strong className="text-foreground">4 years</strong> of top-rated service on Fiverr (M Waleed), Upwork (Waleed Gujjar), and LinkedIn (Waleed Saleem), we have delivered <strong className="text-foreground">300+ autonomous agents</strong>.
+            </p>
+            <div className="mt-8 grid sm:grid-cols-2 gap-4">
+              <a href="https://wa.me/923707837631" target="_blank" rel="noopener noreferrer" className="surface-card rounded-2xl p-4 flex items-center gap-3 hover:border-primary/60 transition-all group">
+                <div className="w-11 h-11 rounded-xl bg-primary/10 border border-primary/40 flex items-center justify-center glow-sm">
+                  <MessageCircle className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-widest text-muted-foreground">WhatsApp</div>
+                  <div className="text-sm font-semibold group-hover:text-primary transition-colors">+92 370 7837631</div>
+                </div>
+              </a>
+              <a href="mailto:waleedgujjar205@gmail.com" className="surface-card rounded-2xl p-4 flex items-center gap-3 hover:border-primary/60 transition-all group">
+                <div className="w-11 h-11 rounded-xl bg-primary/10 border border-primary/40 flex items-center justify-center glow-sm">
+                  <Mail className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-widest text-muted-foreground">Email</div>
+                  <div className="text-sm font-semibold group-hover:text-primary transition-colors break-all">waleedgujjar205@gmail.com</div>
+                </div>
+              </a>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* SERVICES */}
       <section className="mx-auto max-w-7xl px-6 mt-32">
         <Reveal className="text-center max-w-2xl mx-auto">
