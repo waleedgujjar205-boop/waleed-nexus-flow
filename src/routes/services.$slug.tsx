@@ -58,7 +58,7 @@ function ServicePage() {
       <Reveal delay={0.1} className="mt-16">
         <h2 className="font-display font-bold text-2xl mb-6">Capabilities</h2>
         <div className="grid sm:grid-cols-2 gap-4">
-          {service.features.map((f) => (
+          {service.features.map((f: string) => (
             <div key={f} className="surface-card rounded-xl p-5 flex items-start gap-3">
               <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
               <span className="text-sm">{f}</span>
@@ -79,7 +79,7 @@ function ServicePage() {
       <Reveal delay={0.2} className="mt-16">
         <h2 className="font-display font-bold text-2xl mb-6">Stack</h2>
         <div className="flex flex-wrap gap-3">
-          {service.stack.map((t) => (
+          {service.stack.map((t: string) => (
             <span key={t} className="px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-sm text-primary">{t}</span>
           ))}
         </div>
