@@ -4,8 +4,10 @@ import { Menu, X, Zap } from "lucide-react";
 
 const nav = [
   { to: "/", label: "Home" },
-  { to: "/services", label: "Services" },
   { to: "/about", label: "About" },
+  { to: "/services", label: "Skills" },
+  { to: "/testimonials", label: "Testimonials" },
+  { to: "/why-me", label: "Why Me" },
   { to: "/contact", label: "Contact" },
 ];
 
