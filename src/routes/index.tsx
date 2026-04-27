@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Sparkles, Star, Briefcase, Linkedin } from "lucide-react";
+import { ArrowRight, CheckCircle2, Sparkles, Star, Briefcase, Linkedin, MessageCircle, Mail } from "lucide-react";
 import heroImg from "@/assets/hero-nodes.jpg";
+import founderImg from "@/assets/founder-waleed.jpg";
 import { services } from "@/data/services";
 import { ServiceCard } from "@/components/ServiceCard";
 import { Counter } from "@/components/Counter";
