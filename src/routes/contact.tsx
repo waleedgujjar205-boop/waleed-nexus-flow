@@ -61,7 +61,38 @@ function ContactPage() {
         ))}
       </div>
 
-      <Reveal className="mt-16 surface-card rounded-3xl p-10 text-center">
+      <Reveal className="mt-16 surface-card rounded-3xl p-8 md:p-10">
+        <h2 className="font-display font-bold text-2xl md:text-3xl">Tell us about your project.</h2>
+        <p className="mt-2 text-muted-foreground">Fill the form — we'll send back a deployment plan within 24 hours.</p>
+        <form onSubmit={onSubmit} className="mt-8 grid gap-5">
+          <div className="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label className="text-xs uppercase tracking-widest text-muted-foreground">Name</label>
+              <input required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="mt-2 w-full rounded-xl bg-input/60 border border-border px-4 py-3 text-sm focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 transition" placeholder="Your full name" />
+            </div>
+            <div>
+              <label className="text-xs uppercase tracking-widest text-muted-foreground">Email</label>
+              <input required type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="mt-2 w-full rounded-xl bg-input/60 border border-border px-4 py-3 text-sm focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 transition" placeholder="you@company.com" />
+            </div>
+          </div>
+          <div>
+            <label className="text-xs uppercase tracking-widest text-muted-foreground">Project Description</label>
+            <textarea required rows={5} value={form.project} onChange={(e) => setForm({ ...form, project: e.target.value })} className="mt-2 w-full rounded-xl bg-input/60 border border-border px-4 py-3 text-sm focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 transition resize-none" placeholder="Which workflow do you want to automate? Volume, tools, timeline…" />
+          </div>
+          <div className="flex flex-wrap items-center gap-4">
+            <button type="submit" className="inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-7 py-3.5 text-sm font-semibold glow-primary hover:scale-105 transition-transform">
+              <Send className="w-4 h-4" /> Send Project Brief
+            </button>
+            {sent && (
+              <span className="inline-flex items-center gap-2 text-sm text-primary">
+                <CheckCircle2 className="w-4 h-4" /> Opening your mail client…
+              </span>
+            )}
+          </div>
+        </form>
+      </Reveal>
+
+      <Reveal className="mt-10 surface-card rounded-3xl p-10 text-center">
         <h2 className="font-display font-bold text-2xl md:text-3xl">Prefer to talk now?</h2>
         <p className="mt-3 text-muted-foreground">Tap WhatsApp — Waleed personally answers most messages within the hour.</p>
         <a href="https://wa.me/923707837631" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-8 py-4 text-base font-semibold glow-primary hover:scale-105 transition-transform">
