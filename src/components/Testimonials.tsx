@@ -2,7 +2,7 @@ import { Star } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const reviews = [
-  { name: "Daniel Kerr", role: "CEO, NorthOps Logistics", text: "Waleed's voice agent doubled our sales in 30 days. The calls are indistinguishable from a real rep.", rating: 5 },
+  { name: "Daniel Kerr", role: "CEO, NorthOps Logistics", text: "Waleed's voice agent increased our lead conversion by 40% in two weeks! High-level n8n mastery.", rating: 5 },
   { name: "Aisha Rahman", role: "Founder, BloomKart", text: "The Instagram comment-to-DM system pays for itself in a week. Conversion went from 1.2% to 6.8%.", rating: 5 },
   { name: "Marco Bellini", role: "COO, EuroFreight SRL", text: "His Outlook AI now handles 80% of our quote negotiations. Best ROI we've ever logged.", rating: 5 },
   { name: "Priya Shah", role: "Head of Growth, FinNova", text: "Eight years of experience shows. Waleed shipped the entire CRIS dashboard in two weeks.", rating: 5 },

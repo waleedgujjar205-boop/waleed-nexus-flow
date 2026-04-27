@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Lightbulb, TrendingUp } from "lucide-react";
 import { services } from "@/data/services";
 import { WorkflowDiagram } from "@/components/WorkflowDiagram";
 import { Reveal } from "@/components/Reveal";
@@ -76,7 +76,39 @@ function ServicePage() {
         </div>
       </Reveal>
 
-      <Reveal delay={0.2} className="mt-16">
+      <Reveal delay={0.18} className="mt-16">
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="surface-card rounded-2xl p-7">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-primary/10 border border-primary/40 flex items-center justify-center glow-sm">
+                <Lightbulb className="w-5 h-5 text-primary" />
+              </div>
+              <h3 className="font-display font-bold text-xl">How it Works</h3>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {service.name} runs as an end-to-end {service.stack[0]} workflow: it triggers on real-world events,
+              routes data through a brand-tuned LLM layer, and executes actions on your tools — fully autonomously,
+              with audit logs at every step.
+            </p>
+          </div>
+          <div className="surface-card rounded-2xl p-7">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-primary/10 border border-primary/40 flex items-center justify-center glow-sm">
+                <TrendingUp className="w-5 h-5 text-primary" />
+              </div>
+              <h3 className="font-display font-bold text-xl">Business Benefits</h3>
+            </div>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li className="flex gap-2"><span className="text-primary">→</span> Reclaim 20–40 hours/week of manual ops</li>
+              <li className="flex gap-2"><span className="text-primary">→</span> 24/7 execution with zero downtime</li>
+              <li className="flex gap-2"><span className="text-primary">→</span> Measurable ROI within the first 30 days</li>
+              <li className="flex gap-2"><span className="text-primary">→</span> Owned, exportable n8n workflows — no vendor lock-in</li>
+            </ul>
+          </div>
+        </div>
+      </Reveal>
+
+      <Reveal delay={0.22} className="mt-16">
         <h2 className="font-display font-bold text-2xl mb-6">Stack</h2>
         <div className="flex flex-wrap gap-3">
           {service.stack.map((t: string) => (
