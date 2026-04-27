@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
 import { Reveal } from "@/components/Reveal";
-import { Mail, MessageCircle, Linkedin, Briefcase, Star } from "lucide-react";
+import { Mail, MessageCircle, Linkedin, Briefcase, Star, Send, CheckCircle2 } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
