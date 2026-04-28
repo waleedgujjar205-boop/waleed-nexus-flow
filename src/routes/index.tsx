@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Sparkles, Star, Briefcase, Linkedin, MessageCircle, Mail } from "lucide-react";
 import heroImg from "@/assets/hero-nodes.jpg";
+import networkImg from "@/assets/network-visual.jpg";
 import founderImg from "@/assets/founder-waleed.jpg";
 import { services } from "@/data/services";
 import { ServiceCard } from "@/components/ServiceCard";
@@ -191,7 +192,7 @@ function Index() {
           <Reveal delay={0.2}>
             <div className="relative">
               <div className="absolute -inset-4 bg-primary/20 blur-3xl rounded-full" />
-              <img src={heroImg} alt="Automation network" width={1280} height={853} loading="lazy" className="relative rounded-3xl border border-border" />
+              <img src={networkImg} alt="Neon n8n automation network visualization" width={1280} height={853} loading="lazy" className="relative rounded-3xl border border-border" />
             </div>
           </Reveal>
         </div>
